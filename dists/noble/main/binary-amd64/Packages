@@ -50,21 +50,22 @@ Description: WebDAV server with SMB backend and NTLM authentication
  installed neither enabled nor started.
 
 Package: edulution-linbo-vdi
-Version: 1.1.11
+Version: 1.1.12
 Architecture: all
 Maintainer: edulution.io <info@netzint.de>
-Installed-Size: 285
+Installed-Size: 286
 Depends: python3-paramiko, python3-proxmoxer, python3-requests, python3:any, samba-common-bin
 Recommends: linuxmuster-linbo7
 Suggests: linuxmuster-api7
+Conflicts: linuxmuster-linbo-vdi
 Homepage: https://github.com/edulution-io/edulution-linbo-vdi
 Priority: optional
 Section: admin
-Filename: pool/main/e/edulution-linbo-vdi/edulution-linbo-vdi_1.1.11_all.deb
-Size: 81312
-SHA256: a3944f4416ae88ef12d18457e35b1989e81d4ffa4e30907000e4406de73f9df4
-SHA1: 4d109c3a26c7dd6170510cdbe8c2ab5519ce1016
-MD5sum: 40fa04957ad3f71f64cf92983648a046
+Filename: pool/main/e/edulution-linbo-vdi/edulution-linbo-vdi_1.1.12_all.deb
+Size: 81908
+SHA256: f09b95e82ac1d875c2536ab5dfe5743c299a94435059b3f027e0c52ce1395faf
+SHA1: 268175dec939be88a709de0c77dc3ac8708e9b92
+MD5sum: ca879ceb239a065e1700a8a88039d2ec
 Description: VDI service for linuxmuster.net on Proxmox
  edulution-linbo-vdi manages a pool of virtual desktops on a Proxmox VE node
  for a linuxmuster.net server. It builds a master VM from a LINBO image,
