@@ -1,0 +1,34 @@
+Format: 1.8
+Date: Fri, 27 Nov 2026 15:42:45 +0100
+Source: edulution-fileproxy
+Binary: edulution-fileproxy
+Built-For-Profiles: noudeb
+Architecture: arm64
+Version: 1.6.3
+Distribution: noble
+Urgency: medium
+Maintainer: edulution.io <info@edulution.io>
+Changed-By: edulution.io <info@edulution.io>
+Description:
+ edulution-fileproxy - WebDAV server with SMB backend and NTLM authentication
+Changes:
+ edulution-fileproxy (1.6.3) noble; urgency=medium
+ .
+   * Security: pin the Elasticsearch sidecar to 8.19.26, which fixes a node
+     crash through a search query with many clauses (CVE-2026-133925), an
+     endless loop on a crafted compressed request (CVE-2026-133981) and
+     Java4Shell in the bundled JDK on x86-64 CPUs with AVX512_VBMI
+     (CVE-2026-114938). postinst says when the running container is older
+     and how to update it; it never pulls or restarts anything itself.
+   * Wiki search finds pages for a query of more than one word and for words
+     joined by a hyphen when each word ends in `*`, as edulution-ui sends
+     them. Before, such a query found nothing.
+Checksums-Sha1:
+ 45bc8d478fd2993d3a31012e8ea88d7bc97626f4 5763 edulution-fileproxy_1.6.3_arm64.buildinfo
+ 2cde353e21aa72cef8a26fb023c6dc86f57e44e8 7987462 edulution-fileproxy_1.6.3_arm64.deb
+Checksums-Sha256:
+ b4b9c87d07ad7f6d38e18b7ec991129574ccb1405f0669668f22d8e4a2d41ce7 5763 edulution-fileproxy_1.6.3_arm64.buildinfo
+ ce9295db3060b114026d519afdff0309dddd592aa1145a39bbf5321344f26451 7987462 edulution-fileproxy_1.6.3_arm64.deb
+Files:
+ f851bf52e89b7748ee8cf38c161554c7 5763 utils optional edulution-fileproxy_1.6.3_arm64.buildinfo
+ eaf6a6ed6b7c913db36cb01bf4d06216 7987462 utils optional edulution-fileproxy_1.6.3_arm64.deb
