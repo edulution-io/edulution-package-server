@@ -20,10 +20,10 @@ Description: OpenPGP keys of the edulution.io package repository
  regular upgrade.
 
 Package: edulution-linbo-gui7
-Version: 1.1.6~edu
+Version: 1.1.7~edu
 Architecture: all
 Maintainer: Edulution <info@edulution.io>
-Installed-Size: 10219
+Installed-Size: 10376
 Depends: linuxmuster-linbo7 (>= 4.3.0) | linuxmuster-cachingserver-linbo7
 Breaks: linuxmuster-linbo-gui7 (<< 1:1~)
 Replaces: linuxmuster-linbo-gui7 (<< 1:1~)
@@ -31,11 +31,11 @@ Provides: linuxmuster-linbo-gui7
 Homepage: https://github.com/edulution-io/edulution-linbo-gui
 Priority: optional
 Section: admin
-Filename: pool/main/e/edulution-linbo-gui7/edulution-linbo-gui7_1.1.6~edu_all.deb
-Size: 10397466
-SHA256: 891fe5ac804819fd5d3b1f7366f40cf72810123917135fcee48dd138d8bf4d22
-SHA1: 70585301a2f0bbc6ecdfa63044c39fa5c1d1aef7
-MD5sum: cd40263b3aff3a28f47cd715512b4f2e
+Filename: pool/main/e/edulution-linbo-gui7/edulution-linbo-gui7_1.1.7~edu_all.deb
+Size: 10507678
+SHA256: aa6dc0c35951ba48909376023e17542889a9e978a31d0261979b8a433403180b
+SHA1: d160448bac78301b51aa4a02ee2fc0097f24d266
+MD5sum: 670525277bc4cbf3557398151c96d947
 Description: Edulution LINBO GUI - Enhanced Boot Interface
  Drop-in replacement for linuxmuster-linbo-gui7 with modernized
  glassmorphism design, dark theme, and additional OS icons.
@@ -147,20 +147,20 @@ MD5sum: 6230b7dc1a02fbe41f2fcf5d07efa308
 Description: Linuxmuster Fileserver
 
 Package: linuxmuster-linbo-gui7
-Source: edulution-linbo-gui7 (1.1.6~edu)
-Version: 1:1.1.6~edu
+Source: edulution-linbo-gui7 (1.1.7~edu)
+Version: 1:1.1.7~edu
 Architecture: all
 Maintainer: Edulution <info@edulution.io>
 Installed-Size: 43
-Depends: edulution-linbo-gui7 (>= 1.1.6~edu)
+Depends: edulution-linbo-gui7 (>= 1.1.7~edu)
 Homepage: https://github.com/edulution-io/edulution-linbo-gui
 Priority: optional
 Section: oldlibs
-Filename: pool/main/e/edulution-linbo-gui7/linuxmuster-linbo-gui7_1.1.6~edu_all.deb
-Size: 14552
-SHA256: 7bbbf85a5b515a9e13462f703832ff0022fc0f5fac1f53838d04de1cb47af60c
-SHA1: de569a5af24792324a4acaa2ab239500bf67f49c
-MD5sum: 7020e303c9eb930239d3bbe64f3c2c22
+Filename: pool/main/e/edulution-linbo-gui7/linuxmuster-linbo-gui7_1.1.7~edu_all.deb
+Size: 15310
+SHA256: 0d311e7c82f1598e3d4505dd38b161c4c651a5db0d006093af04c60e6cba8248
+SHA1: 065d4f43136f3b57d2da35434fd8c256655853b9
+MD5sum: c50d5b31f6c58678de84c936a89cdec8
 Description: transitional package for edulution-linbo-gui7
  Moves a server from the linuxmuster.net LINBO GUI to edulution-linbo-gui7
  with a regular upgrade. The package is empty and can be removed once

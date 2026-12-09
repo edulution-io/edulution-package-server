@@ -49,11 +49,11 @@
   },
   {
     "name": "edulution-linbo-gui7",
-    "version": "1.1.6~edu",
+    "version": "1.1.7~edu",
     "architecture": "all",
     "dist": "resolute",
-    "size": "10397466",
-    "filename": "/pool/main/e/edulution-linbo-gui7/edulution-linbo-gui7_1.1.6~edu_all.deb"
+    "size": "10507678",
+    "filename": "/pool/main/e/edulution-linbo-gui7/edulution-linbo-gui7_1.1.7~edu_all.deb"
   },
   {
     "name": "edulution-linbo-vdi",
@@ -105,11 +105,11 @@
   },
   {
     "name": "linuxmuster-linbo-gui7",
-    "version": "1:1.1.6~edu",
+    "version": "1:1.1.7~edu",
     "architecture": "all",
     "dist": "resolute",
-    "size": "14552",
-    "filename": "/pool/main/e/edulution-linbo-gui7/linuxmuster-linbo-gui7_1.1.6~edu_all.deb"
+    "size": "15310",
+    "filename": "/pool/main/e/edulution-linbo-gui7/linuxmuster-linbo-gui7_1.1.7~edu_all.deb"
   },
   {
     "name": "linuxmuster-linbo7",
