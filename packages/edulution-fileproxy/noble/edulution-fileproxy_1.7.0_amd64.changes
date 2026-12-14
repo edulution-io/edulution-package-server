@@ -1,0 +1,42 @@
+Format: 1.8
+Date: Mon, 14 Dec 2026 17:44:38 +0100
+Source: edulution-fileproxy
+Binary: edulution-fileproxy
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.7.0
+Distribution: noble
+Urgency: medium
+Maintainer: edulution.io <info@edulution.io>
+Changed-By: edulution.io <info@edulution.io>
+Description:
+ edulution-fileproxy - WebDAV server with SMB backend and NTLM authentication
+Changes:
+ edulution-fileproxy (1.7.0) noble; urgency=medium
+ .
+   * Security: build with Go 1.26.12 and golang.org/x/net 0.65.0, which fix
+     five advisories govulncheck reports as reachable: excessive CPU in IDNA
+     processing and in forwarding many trailers (GO-2026-7051,
+     GO-2026-7052), excessive allocations in media type parsing
+     (GO-2026-7037), large Content-Disposition headers pinned by small
+     multipart field names (GO-2026-7039) and an HTTP/2 connection through
+     an HTTPS proxy pooled under the target's authority (GO-2026-7049).
+   * A folder download takes two optional query parameters: hidden=false
+     leaves out files and folders whose name starts with a dot or that are
+     marked hidden, and exclude=<name>, repeatable, leaves out every folder
+     of that name at any depth. A query that does not parse, or an invalid
+     hidden or exclude, is answered 400 before any byte of the archive is
+     sent. Before, the query was ignored.
+   * COPY of a folder takes the same parameters on the source URL and leaves
+     out of the copy what a folder download leaves out of the archive. An
+     invalid query is answered 400 before anything is copied. Without the
+     parameters COPY copies everything, as before.
+Checksums-Sha1:
+ 061b6325e0a2c25aedae5d88df99384480ae2fbd 5763 edulution-fileproxy_1.7.0_amd64.buildinfo
+ 9b108d980215d91a06754f936b18f680f6d17029 9119244 edulution-fileproxy_1.7.0_amd64.deb
+Checksums-Sha256:
+ db73451dd5c602f04835e347bba3a284f84c2b073706b3fbaee56cc45551c90e 5763 edulution-fileproxy_1.7.0_amd64.buildinfo
+ c85299133199a19e2f6a594f2d1ccf0ccba889a5580128810848f7d731002614 9119244 edulution-fileproxy_1.7.0_amd64.deb
+Files:
+ 8ea2a8f7376094e7f32392e4020bfe06 5763 utils optional edulution-fileproxy_1.7.0_amd64.buildinfo
+ 251df8f33379c61b00c55f5ef2d3d66e 9119244 utils optional edulution-fileproxy_1.7.0_amd64.deb
