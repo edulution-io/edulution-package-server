@@ -20,19 +20,19 @@ Description: OpenPGP keys of the edulution.io package repository
  regular upgrade.
 
 Package: edulution-fileproxy
-Version: 1.6.3
+Version: 1.7.0
 Architecture: amd64
 Maintainer: edulution.io <info@edulution.io>
-Installed-Size: 33650
+Installed-Size: 33690
 Depends: adduser, edulution-archive-keyring (>= 2026.11.18), openssl
 Homepage: https://github.com/edulution-io/edulution-fileproxy
 Priority: optional
 Section: utils
-Filename: pool/main/e/edulution-fileproxy/edulution-fileproxy_1.6.3_amd64.deb
-Size: 9102434
-SHA256: 7e407f0b4685c46085bb552a6a31bf9a09ca9381affcccb05e3913cbdf2dd07c
-SHA1: 6b064255b1f72ed90a3e78f7a1baadf9f702f65c
-MD5sum: 1e9c65bd8ac73eeacc673c8b1e09dfe3
+Filename: pool/main/e/edulution-fileproxy/edulution-fileproxy_1.7.0_amd64.deb
+Size: 9119244
+SHA256: c85299133199a19e2f6a594f2d1ccf0ccba889a5580128810848f7d731002614
+SHA1: 9b108d980215d91a06754f936b18f680f6d17029
+MD5sum: 251df8f33379c61b00c55f5ef2d3d66e
 Description: WebDAV server with SMB backend and NTLM authentication
  edulution-fileproxy exposes the shares of a Samba/Active Directory file server
  over WebDAV, so that desktop clients and the edulution web UI reach the same

@@ -1,7 +1,7 @@
 Origin: package.edulution.io
 Label: package.edulution.io
 Codename: noble
-Date: Wed, 09 Dec 2026 12:16:31 UTC
+Date: Tue, 15 Dec 2026 06:41:25 UTC
 Architectures: i386 amd64 arm64
 Components: main
 Description: Ubuntu 24.04 (noble) stable
@@ -9,11 +9,11 @@ MD5Sum:
  1aaace1397617d20eb9a17c5bd0bd936 2032 main/binary-i386/Packages
  71896ef9ec13792b602eb9c6ba8fdefa 1056 main/binary-i386/Packages.gz
  acea83b51522524bb8ff8c3916bc11d3 133 main/binary-i386/Release
- c4569399d81db679a80361c8543a1fa7 3525 main/binary-amd64/Packages
- 3fafeb7663e7413cb2718f11d3110b75 1677 main/binary-amd64/Packages.gz
+ 38059ed33ff80a9c63107df682912732 3525 main/binary-amd64/Packages
+ 8762e329b88dea3863a08923b17bb392 1676 main/binary-amd64/Packages.gz
  b75f542ab8c306cfefbe73f18435ddd4 134 main/binary-amd64/Release
- 0b1870930a049dbf364bda1dbab69188 3525 main/binary-arm64/Packages
- ec37bdfb1c9405edaa2df16d856ba9d2 1673 main/binary-arm64/Packages.gz
+ 2bca57fbf7fb8d9d88128c44d75f2a26 3525 main/binary-arm64/Packages
+ 8357fbc23b96dd5a1ec0472ae445ddf6 1674 main/binary-arm64/Packages.gz
  16f5878dda8fc6ab37e007c46f61c390 134 main/binary-arm64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 main/source/Sources
  7029066c27ac6f5ef18d660d5741979a 20 main/source/Sources.gz
@@ -22,11 +22,11 @@ SHA1:
  bb1965b7f22be306e24c51c8c2a2ffb34857fe0f 2032 main/binary-i386/Packages
  1d2e859363fbff7d41b9207376c72d085a466b7d 1056 main/binary-i386/Packages.gz
  f4570b84d00466a7061f1bd2087f88c657604319 133 main/binary-i386/Release
- 33f0156c188e068e17e65470e176e522732a4ca8 3525 main/binary-amd64/Packages
- 59a3b93bcf7592cd847aded68deede23ea3c8f32 1677 main/binary-amd64/Packages.gz
+ e742489c825f08b1ac53923a61eb3523416a23cc 3525 main/binary-amd64/Packages
+ b5622779750e5af5b4904fb86fc03c3e17a06b39 1676 main/binary-amd64/Packages.gz
  78e2b942c508e2b7f182a0a5795ae35c0e2f20ff 134 main/binary-amd64/Release
- 8463a7ec3e09dda867f084fba1b3b3609a33a181 3525 main/binary-arm64/Packages
- ea3bd6325a2ab6da12bed1a6872660cbe882cf0e 1673 main/binary-arm64/Packages.gz
+ 09ee580cce87ea001d10fdb75dfe30295c09a332 3525 main/binary-arm64/Packages
+ caebdec966cea112d27f7bf4f102bd5642bc6c56 1674 main/binary-arm64/Packages.gz
  e13fde79256f04e4a1a999f4fca593f1a61f16d8 134 main/binary-arm64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/source/Sources
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/source/Sources.gz
@@ -35,11 +35,11 @@ SHA256:
  6c3a215109b3e68904dec9d290c7df9c4d98a111693765ba350b574ee1adb3c6 2032 main/binary-i386/Packages
  0474a98001f9d1768a98003183e3f1ab562302b959f81d532b9a849db0fc21f0 1056 main/binary-i386/Packages.gz
  1b9aa4164c5252c48cf1bfb803ce4ced526d01dba3b7d9c1d69c572468034aa1 133 main/binary-i386/Release
- d9c470cb075577800fd810923266a8427b82748ee43cf7c7694f0cd54df990fe 3525 main/binary-amd64/Packages
- 2c8e0fa3684f8f046a48af5baa416090e9a2ff628ca87ff97b6038552948863d 1677 main/binary-amd64/Packages.gz
+ 1e64fbeeac2d2e115ceeee6f46e85555c41da5d5e57ab001fa78a2bfe22d5927 3525 main/binary-amd64/Packages
+ 8d35286c0b7456da3afab6591337410abbc0e4cc3d42188a002254fe7a48ce8b 1676 main/binary-amd64/Packages.gz
  74f7bfde17d1f414c85baeadf2b64625668094a01c665aad809e7ccdfe0809fa 134 main/binary-amd64/Release
- 0bc94c0f84735974909746a83ba6f0b1f664fb142abbaae9e1ef3d11c436394e 3525 main/binary-arm64/Packages
- 810f76b53fc0c996c976f3abe55e654e1f4ffffb3e442187378e70c9ff682b5c 1673 main/binary-arm64/Packages.gz
+ 4471ff4473ba6f465fc69b159fbfb62918ff947eeb8e0dd2eecaf3f77593d837 3525 main/binary-arm64/Packages
+ 2546b1e5bc86df751ce0fae5f0f68a519ca0bdbe53d8191fd8e98aabc21ead06 1674 main/binary-arm64/Packages.gz
  4cc76c1f62cdcee0a08e56ef5276208fc92c31d6071f18d1898317d4485e26af 134 main/binary-arm64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/source/Sources
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/source/Sources.gz
