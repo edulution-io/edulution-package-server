@@ -1,0 +1,42 @@
+Format: 1.8
+Date: Mon, 14 Dec 2026 17:44:38 +0100
+Source: edulution-fileproxy
+Binary: edulution-fileproxy
+Built-For-Profiles: noudeb
+Architecture: arm64
+Version: 1.7.0
+Distribution: noble
+Urgency: medium
+Maintainer: edulution.io <info@edulution.io>
+Changed-By: edulution.io <info@edulution.io>
+Description:
+ edulution-fileproxy - WebDAV server with SMB backend and NTLM authentication
+Changes:
+ edulution-fileproxy (1.7.0) noble; urgency=medium
+ .
+   * Security: build with Go 1.26.12 and golang.org/x/net 0.65.0, which fix
+     five advisories govulncheck reports as reachable: excessive CPU in IDNA
+     processing and in forwarding many trailers (GO-2026-7051,
+     GO-2026-7052), excessive allocations in media type parsing
+     (GO-2026-7037), large Content-Disposition headers pinned by small
+     multipart field names (GO-2026-7039) and an HTTP/2 connection through
+     an HTTPS proxy pooled under the target's authority (GO-2026-7049).
+   * A folder download takes two optional query parameters: hidden=false
+     leaves out files and folders whose name starts with a dot or that are
+     marked hidden, and exclude=<name>, repeatable, leaves out every folder
+     of that name at any depth. A query that does not parse, or an invalid
+     hidden or exclude, is answered 400 before any byte of the archive is
+     sent. Before, the query was ignored.
+   * COPY of a folder takes the same parameters on the source URL and leaves
+     out of the copy what a folder download leaves out of the archive. An
+     invalid query is answered 400 before anything is copied. Without the
+     parameters COPY copies everything, as before.
+Checksums-Sha1:
+ 3c480da397b853060f4acc19067f308a4585afb7 5763 edulution-fileproxy_1.7.0_arm64.buildinfo
+ 465fbf216601f27595839b82b7b0fe11f1425da3 8002034 edulution-fileproxy_1.7.0_arm64.deb
+Checksums-Sha256:
+ fc98782e0dce89a133e0bd2ca794585b3e1ac11f43be8d9e9e50a86e87eb6083 5763 edulution-fileproxy_1.7.0_arm64.buildinfo
+ 92f2c0423481e7d0a2258b1e654b1bffe4eb42f86665d21baf720263cb2f2dd9 8002034 edulution-fileproxy_1.7.0_arm64.deb
+Files:
+ ff6367bd084ef1970cebc8a78fb86896 5763 utils optional edulution-fileproxy_1.7.0_arm64.buildinfo
+ a0569be5bd9841c3fade830feed71669 8002034 utils optional edulution-fileproxy_1.7.0_arm64.deb

@@ -2,16 +2,16 @@ Format: 1.0
 Source: edulution-fileproxy
 Binary: edulution-fileproxy
 Architecture: arm64
-Version: 1.6.3
+Version: 1.7.0
 Checksums-Md5:
- eaf6a6ed6b7c913db36cb01bf4d06216 7987462 edulution-fileproxy_1.6.3_arm64.deb
+ a0569be5bd9841c3fade830feed71669 8002034 edulution-fileproxy_1.7.0_arm64.deb
 Checksums-Sha1:
- 2cde353e21aa72cef8a26fb023c6dc86f57e44e8 7987462 edulution-fileproxy_1.6.3_arm64.deb
+ 465fbf216601f27595839b82b7b0fe11f1425da3 8002034 edulution-fileproxy_1.7.0_arm64.deb
 Checksums-Sha256:
- ce9295db3060b114026d519afdff0309dddd592aa1145a39bbf5321344f26451 7987462 edulution-fileproxy_1.6.3_arm64.deb
+ 92f2c0423481e7d0a2258b1e654b1bffe4eb42f86665d21baf720263cb2f2dd9 8002034 edulution-fileproxy_1.7.0_arm64.deb
 Build-Origin: Ubuntu
 Build-Architecture: amd64
-Build-Date: Mon, 30 Nov 2026 17:47:42 +0000
+Build-Date: Mon, 14 Dec 2026 17:47:05 +0000
 Build-Path: /build/edulution-fileproxy
 Build-Tainted-By:
  merged-usr-via-aliased-dirs
@@ -165,4 +165,4 @@ Environment:
  DEB_BUILD_OPTIONS="parallel=2"
  DEB_BUILD_PROFILES="noudeb"
  LANG="C.UTF-8"
- SOURCE_DATE_EPOCH="1795790565"
+ SOURCE_DATE_EPOCH="1797266678"
