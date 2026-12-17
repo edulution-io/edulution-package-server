@@ -2,15 +2,15 @@ Format: 1.0
 Source: linuxmuster-cli7
 Binary: linuxmuster-cli7
 Architecture: all
-Version: 1:7.4.13~edu
+Version: 1:7.4.14~edu
 Maintainer: Arnaud Kientz <arnaud@linuxmuster.net>
 Standards-Version: 5.0.0
 Build-Depends: debhelper (>= 5.0.0)
 Package-List:
  linuxmuster-cli7 deb linuxmuster optional arch=all
 Checksums-Sha1:
- d27d55c5299af651339f572daacd6d370e36115f 72053 linuxmuster-cli7_7.4.13~edu.tar.gz
+ 715ebe251f80ffa1c90b46f878e0beef6fd455f5 84086 linuxmuster-cli7_7.4.14~edu.tar.gz
 Checksums-Sha256:
- 7f0c5d570bcb7f4ce421e0d8800a63db5733c435e8a959c55229bb64c6fc4877 72053 linuxmuster-cli7_7.4.13~edu.tar.gz
+ 86107577172a6544bad300d0f9f77384012e232d3c6f1c30c16d71a336a42e94 84086 linuxmuster-cli7_7.4.14~edu.tar.gz
 Files:
- 4bf556a98d8933d3c3e3807be0d8ccea 72053 linuxmuster-cli7_7.4.13~edu.tar.gz
+ cb48319b5659dbda95129a0a4e824ba8 84086 linuxmuster-cli7_7.4.14~edu.tar.gz

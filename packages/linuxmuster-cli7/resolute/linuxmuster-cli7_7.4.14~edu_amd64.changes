@@ -1,0 +1,36 @@
+Format: 1.8
+Date: Mon, 14 Dec 2026 12:43:03 +0100
+Source: linuxmuster-cli7
+Binary: linuxmuster-cli7
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1:7.4.14~edu
+Distribution: lmn74
+Urgency: medium
+Maintainer: Arnaud Kientz <arnaud@linuxmuster.net>
+Changed-By: Lukas Lukic-Spitznagel <lukas.spitznagel@netzint.de>
+Description:
+ linuxmuster-cli7 - Tools and CLI for the linuxmuster.net 7 server.
+Changes:
+ linuxmuster-cli7 (1:7.4.14~edu) lmn74; urgency=medium
+ .
+   * New command group lmncli linbo drivers to manage Windows driver
+     profiles (models, profiles, show, create, match, assign, unassign,
+     delete, status). Changes that take drivers away ask first, --yes skips
+     the question.
+   * Depends on linuxmuster-tools7 (>= 1:7.4.22~edu).
+Checksums-Sha1:
+ 5dcee31092686781af6e5e48507c9fb59634c201 586 linuxmuster-cli7_7.4.14~edu.dsc
+ 715ebe251f80ffa1c90b46f878e0beef6fd455f5 84086 linuxmuster-cli7_7.4.14~edu.tar.gz
+ 41c75aee606ca6fcb9e51dc8c03a7ba03df5e957 60318 linuxmuster-cli7_7.4.14~edu_all.deb
+ f82312604fb972c336b9af5b7b02016bb7d96ef5 7772 linuxmuster-cli7_7.4.14~edu_amd64.buildinfo
+Checksums-Sha256:
+ 614f188f633830f661141366bbd6d562656716c24f9e89a2beb0c9fdbc010358 586 linuxmuster-cli7_7.4.14~edu.dsc
+ 86107577172a6544bad300d0f9f77384012e232d3c6f1c30c16d71a336a42e94 84086 linuxmuster-cli7_7.4.14~edu.tar.gz
+ 82a178162aba5e63e4b023a5b5f8ed3615148f6166f449e67a1685069d3236b0 60318 linuxmuster-cli7_7.4.14~edu_all.deb
+ 1c4891bd0b45f5d00f8827bd99087e292dac000572da81a64e021b352e67e3a0 7772 linuxmuster-cli7_7.4.14~edu_amd64.buildinfo
+Files:
+ e1c831c0d19771ef7ef6092c377d0061 586 linuxmuster optional linuxmuster-cli7_7.4.14~edu.dsc
+ cb48319b5659dbda95129a0a4e824ba8 84086 linuxmuster optional linuxmuster-cli7_7.4.14~edu.tar.gz
+ cae8596aff40c9dac711dc636ef84377 60318 linuxmuster optional linuxmuster-cli7_7.4.14~edu_all.deb
+ 707f082d4be1f88820df6ff2a95b9052 7772 linuxmuster optional linuxmuster-cli7_7.4.14~edu_amd64.buildinfo
