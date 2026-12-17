@@ -2,15 +2,15 @@ Format: 1.0
 Source: linuxmuster-tools7
 Binary: linuxmuster-tools7
 Architecture: all
-Version: 1:7.4.21~edu
+Version: 1:7.4.22~edu
 Maintainer: Arnaud Kientz <arnaud@linuxmuster.net>
 Standards-Version: 5.0.0
 Build-Depends: debhelper (>= 5.0.0)
 Package-List:
  linuxmuster-tools7 deb linuxmuster optional arch=all
 Checksums-Sha1:
- 1c9f26ded2f0040d98a363b951942303c6d73d75 351980 linuxmuster-tools7_7.4.21~edu.tar.gz
+ 1cdbc1b65dfcd5628f8989e1d7481cf9bc919ff1 409355 linuxmuster-tools7_7.4.22~edu.tar.gz
 Checksums-Sha256:
- fc37b7e50484cfbab9f84a019d513a75c0ebbfb1e68957b93fb05de6132da49d 351980 linuxmuster-tools7_7.4.21~edu.tar.gz
+ 34fc183e2a2d3d8fac64ea899978f9b984f19a6010a5eb38cfd01612bebc9111 409355 linuxmuster-tools7_7.4.22~edu.tar.gz
 Files:
- f352f291b97fbb53377bc05f2c6f01b0 351980 linuxmuster-tools7_7.4.21~edu.tar.gz
+ 228c8afd19e3c4ed0f1f9032fdd4abde 409355 linuxmuster-tools7_7.4.22~edu.tar.gz
