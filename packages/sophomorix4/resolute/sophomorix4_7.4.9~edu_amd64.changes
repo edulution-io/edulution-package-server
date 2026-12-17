@@ -1,0 +1,47 @@
+Format: 1.8
+Date: Mon, 14 Dec 2026 12:43:03 +0100
+Source: sophomorix4
+Binary: sophomorix-samba
+Built-For-Profiles: noudeb
+Architecture: source all
+Version: 1:7.4.9~edu
+Distribution: lmn74
+Urgency: medium
+Maintainer: Rüdiger Beck <jeffbeck@web.de>
+Changed-By: Lukas Lukic-Spitznagel <lukas.spitznagel@netzint.de>
+Description:
+ sophomorix-samba - Sophomorix for Samba 4
+Changes:
+ sophomorix4 (1:7.4.9~edu) lmn74; urgency=medium
+ .
+   * [security] Commands are hardened against untrusted values from
+     devices.csv and school.conf, the administrator password is passed
+     through the environment instead of the command line.
+   * [check] A class named like an existing user or other AD object is
+     refused (exit code 1); new logins can no longer take the name of a new
+     class.
+   * [update] A class change moves the home first and only changes the user
+     if that worked; a user whose class group was missing is repaired by the
+     next class change. Users that could not be added or moved stay in the
+     queues.
+   * [print] Names are checked, empty list entries refused, mapped class
+     names (CLASSNAME_MAP) print again, all LaTeX auxiliary files are
+     removed, only the files of this run are copied with --caller-copy.
+   * [print] Password lists are converted to PDF through pipes (AppArmor of
+     gs on Ubuntu 26.04).
+   * Depends on cm-super, without it pdflatex can not create the PDF.
+Checksums-Sha1:
+ 01ecbe87fc83142f7ef84ab34f661e6f130b6b90 573 sophomorix4_7.4.9~edu.dsc
+ 9d96a8d90159ef25043d75f4e3e267983ce65277 766172 sophomorix4_7.4.9~edu.tar.xz
+ 6a372f93a91f950ea5beb9cf938aa1661aeed39f 265988 sophomorix-samba_7.4.9~edu_all.deb
+ 9062f838c1f316ad198a11508b08d731111b1b4d 10778 sophomorix4_7.4.9~edu_amd64.buildinfo
+Checksums-Sha256:
+ 41a1bb8bda153afee151f085d406d6292322e6447b9c26c844bd2bb8a57a172b 573 sophomorix4_7.4.9~edu.dsc
+ d41fdaf2290cf8e84e045464ea9ddee11b20cbb747e63c376286ce7ee22a01de 766172 sophomorix4_7.4.9~edu.tar.xz
+ 2378c3a761fe8fe8808788f2874dea5a50cc2775baa503efe826e79a0716135a 265988 sophomorix-samba_7.4.9~edu_all.deb
+ 5a81d5d7e575c9d1de614e93b38c90d6294847610420cb2fc8c8f089c0e4f7da 10778 sophomorix4_7.4.9~edu_amd64.buildinfo
+Files:
+ 6fd860f1ca6885f218ad26d7eafb2c98 573 admin optional sophomorix4_7.4.9~edu.dsc
+ cc640d0139cd9674ba1693a14eaa4850 766172 admin optional sophomorix4_7.4.9~edu.tar.xz
+ 56f72ab1700dd6dbfaf90c2c96e3f65b 265988 admin optional sophomorix-samba_7.4.9~edu_all.deb
+ 6b32938212e608d1c4ad70877276e0fd 10778 admin optional sophomorix4_7.4.9~edu_amd64.buildinfo
