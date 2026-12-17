@@ -1,0 +1,35 @@
+Format: 1.8
+Date: Mon, 14 Dec 2026 12:43:03 +0100
+Source: linuxmuster-linbo7
+Binary: linuxmuster-linbo7
+Built-For-Profiles: derivative.ubuntu noudeb
+Architecture: source all
+Version: 1:7.4.22~edu
+Distribution: lmn74
+Urgency: medium
+Maintainer: Thomas Schmitt <thomas@linuxmuster.net>
+Changed-By: Lukas Lukic-Spitznagel <lukas.spitznagel@netzint.de>
+Description:
+ linuxmuster-linbo7 - linuxmuster-linbo7
+Changes:
+ linuxmuster-linbo7 (1:7.4.22~edu) lmn74; urgency=medium
+ .
+   * [torrent] The piece size is picked from the image size.
+   * [linbo-remote] Run record with run id, user, schema version and a start
+     line; the stable log name links to the latest run.
+   * [linbo_sync] Windows boot files fall back to the plain group.
+Checksums-Sha1:
+ 4198676a932cf361e934524086b9361472a43642 1235 linuxmuster-linbo7_7.4.22~edu.dsc
+ 5ebf7d19d52129028ec675ec12494593125c958c 2055671 linuxmuster-linbo7_7.4.22~edu.tar.gz
+ b041db8cb9ac8393bc79876dd3edff06b145c1fe 101572420 linuxmuster-linbo7_7.4.22~edu_all.deb
+ 23ea023b97a131cc8f99a712621245da647661a4 15367 linuxmuster-linbo7_7.4.22~edu_amd64.buildinfo
+Checksums-Sha256:
+ d0c7ecf1856cd00d449513bf6d3205639bc2ecdadfad40a7d07effb5d682f757 1235 linuxmuster-linbo7_7.4.22~edu.dsc
+ 99b11842400ac2b1e3f6e491241be0b95bf24363d1056658b82a12ba6d99e810 2055671 linuxmuster-linbo7_7.4.22~edu.tar.gz
+ 42ee32d67bb3022c85a66d1664ab874e41958349f256b90cb0f25f8626205d97 101572420 linuxmuster-linbo7_7.4.22~edu_all.deb
+ 9e75fd87a22f629557788e5b982fc6b028e5a9a40d6c182ea52a609188137e7f 15367 linuxmuster-linbo7_7.4.22~edu_amd64.buildinfo
+Files:
+ 2b34e440ad767c529fb0dc318c67ac68 1235 admin extra linuxmuster-linbo7_7.4.22~edu.dsc
+ 1ab9cd15d464b7034db9486664de98fc 2055671 admin extra linuxmuster-linbo7_7.4.22~edu.tar.gz
+ 9e23ef12bca6d53cf7c4aa6c30ceaef2 101572420 admin extra linuxmuster-linbo7_7.4.22~edu_all.deb
+ 9e0738f039d3167f22fdb0a8cb259935 15367 admin extra linuxmuster-linbo7_7.4.22~edu_amd64.buildinfo
